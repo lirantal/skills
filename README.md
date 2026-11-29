@@ -65,6 +65,7 @@ Individual skills remain discoverable in their [`SKILL.md`](skills/) files:
 - [`gh-bulk-pr-triage`](skills/gh-bulk-pr-triage/SKILL.md)
 - [`gh-bulk-repo-edit`](skills/gh-bulk-repo-edit/SKILL.md)
 - [`gh-repo-init-context`](skills/gh-repo-init-context/SKILL.md)
+- [`lirantal-seo`](skills/lirantal-seo/SKILL.md)
 - [`writing-style-explainer`](skills/writing-style-explainer/SKILL.md)
 
 ## Repository layout
