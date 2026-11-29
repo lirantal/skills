@@ -1,0 +1,14 @@
+name: seo
+version: 1.0.0
+description: APM bundle for technical SEO, content, AI discovery, and modern web guidance
+author: Liran Tal
+dependencies:
+  apm:
+  - lirantal/skills/skills/lirantal-seo
+  - addyosmani/web-quality-skills/skills/seo#afa8da942115f2961fdbfa80807ea0b232ff6c00
+  - coreyhaines31/marketingskills/skills/ai-seo#5b2b400eec1e7e1cec76245a715d0b0d4fd2a9c1
+  - coreyhaines31/marketingskills/skills/programmatic-seo#5b2b400eec1e7e1cec76245a715d0b0d4fd2a9c1
+  - GoogleChrome/modern-web-guidance/skills/modern-web-guidance#64a6d708f5a43f2cd3fde5d4d7db3905ba1bdf65
+  mcp: []
+includes: auto
+scripts: {}
