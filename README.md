@@ -41,9 +41,10 @@ cd my-agent-project
 
 apm install lirantal/skills/bundles/writing --target codex
 apm install lirantal/skills/bundles/frontend-design --target codex
+apm install lirantal/skills/bundles/seo --target codex
 ```
 
-Project-scope installs update the current project, not your global APM state. Both commands add dependencies to the same `apm.yml`. APM writes `apm.lock.yaml` for reproducibility, so teams should commit both `apm.yml` and `apm.lock.yaml`; collaborators and CI should run `apm install` from the project root to restore dependencies from the committed manifest and lockfile. The generated `apm_modules/` directory is cache/output and should not be committed.
+Project-scope installs update the current project, not your global APM state. These commands add dependencies to the same `apm.yml`. APM writes `apm.lock.yaml` for reproducibility, so teams should commit both `apm.yml` and `apm.lock.yaml`; collaborators and CI should run `apm install` from the project root to restore dependencies from the committed manifest and lockfile. The generated `apm_modules/` directory is cache/output and should not be committed.
 
 | Need | Command shape | Result |
 | --- | --- | --- |
@@ -57,6 +58,7 @@ Project-scope installs update the current project, not your global APM state. Bo
 | --- | --- |
 | [`writing`](bundles/writing/apm.yml) | `writing-style-explainer`, `blader/humanizer`, and `jxnl/dots/agents/skills/audit-ai-writing`. |
 | [`frontend-design`](bundles/frontend-design/apm.yml) | `anthropics/skills/skills/frontend-design` and `jakubkrehel/make-interfaces-feel-better/skills/make-interfaces-feel-better`. |
+| [`seo`](bundles/seo/apm.yml) | `lirantal-seo`, `seo` by Addy Osmani, `ai-seo` and `programmatic-seo` from Marketing Skills, and `modern-web-guidance` from Google Chrome. |
 
 Individual skills remain discoverable in their [`SKILL.md`](skills/) files:
 
